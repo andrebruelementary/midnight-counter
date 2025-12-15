@@ -1,0 +1,77 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Midnight Counter dApp
+    link(rel="stylesheet" href="/css/styles.css")
+  
+  body
+    .container
+      //- Header
+      header.header
+        h1.title 🔢 Midnight Counter
+        p.subtitle Test your dApp with a simple counter contract
+      
+      //- Status Messages
+      #statusMessage.status-message(style="display: none;")
+      
+      //- Contract Info
+      section.section
+        .card
+          h3 Contract Information
+          .info-row
+            span.label Status:
+            span#contractStatus.value ⏳ Checking...
+          .info-row
+            span.label Address:
+            span#contractAddress.value Not deployed
+      
+      //- Wallet Connection
+      section.section
+        .card
+          h3 Wallet Connection
+          button#connectBtn.btn.btn-primary Connect Lace Wallet
+          button#disconnectBtn.btn.btn-secondary(style="display: none;") Disconnect
+          
+          #walletInfo.wallet-info(style="display: none;")
+            .info-row
+              span.label Connected Address:
+              span#walletAddress.value.address-display
+      
+      //- Counter Section (shown after wallet connection)
+      section#counterSection.section(style="display: none;")
+        .card
+          h2 Counter Contract
+          
+          .counter-display
+            p.counter-label Current Value:
+            h1#counterValue.counter-value 0
+            p.last-updated
+              | Last updated: 
+              span#lastUpdated Never
+          
+          .counter-controls
+            button#incrementBtn.btn.btn-primary
+              | 🔢 Increment Counter
+            button#refreshBtn.btn.btn-secondary
+              | 🔄 Refresh Value
+      
+      //- Counter History
+      section#historySection.section
+        .card
+          h2 Counter History
+          #counterHistory.history-list
+            p.no-history Click increment to start interacting with the contract!
+      
+      //- Footer
+      footer.footer
+        p Built with 
+          a(href="https://midnight.network" target="_blank") Midnight Network
+        p 
+          a(href="https://docs.midnight.network" target="_blank") Documentation
+          |  | 
+          a(href="https://github.com/midnightntwrk" target="_blank") GitHub
+    
+    //- Scripts
+    script(type="module" src="/js/app.js")

@@ -1,0 +1,91 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+compiled/
+
+# Compiled JavaScript (generated from TypeScript)
+public/js/**/*.js
+public/js/**/*.js.map
+public/js/**/*.mjs
+public/js/**/*.mjs.map
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Vite
+.vite/
+node_modules/.vite/
+
+# LevelDB / Private state (wallet data) - CRITICAL TO EXCLUDE
+*.ldb
+*.log
+CURRENT
+LOCK
+LOG
+LOG.old
+MANIFEST-*
+*-level-db/
+midnight-level-db/
+*-private-state/
+*.level/
+
+# Deployment info (environment-specific)
+deployment.json
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# WASM files from node_modules
+*.wasm
+
+# Delete/backup scripts
+*-delete.js
+*-delete.ts
+*.backup
+*.bak   
+
+package-lock.json

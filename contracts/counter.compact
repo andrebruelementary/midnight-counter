@@ -1,0 +1,14 @@
+// counter.compact
+// ACTUAL working contract from Midnight documentation
+// Source: https://docs.midnight.network/academy/module-6
+
+pragma language_version >= 0.16 && <= 0.18;
+import CompactStandardLibrary;
+
+// public state
+export ledger round: Counter;
+
+// transition function changing public state
+export circuit increment(): [] {
+  round.increment(1);
+}
